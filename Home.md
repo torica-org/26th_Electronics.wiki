@@ -1,3 +1,3 @@
 # Welcome to the TORICA_Electric wiki!
 
-ここには様々な資料を配置するつもりです！
+東京理科大学鳥人間サークル鳥科 電装班のWikiです．
