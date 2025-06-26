@@ -1,2 +1,2 @@
-25代班長: [AT2032]()
-26代班長: [00kenno](https://github.com/00kenno)
+- 25代班長: [AT2032](https://github.com/orgs/TORICA-25th/people/AT2032)
+- 26代班長: [00kenno](https://github.com/00kenno)
