@@ -15,4 +15,4 @@
 - ACアダプタPA-55Aが標準付属されています。
 ※ACアダプタPA-55Aのみのメーカー販売はしておりません。
 
-(引用：https://www.exseli.com/details/2852/VAC-70.html#catalog)
+(引用：https://www.exseli.com/details/2852/VAC-70.html)
