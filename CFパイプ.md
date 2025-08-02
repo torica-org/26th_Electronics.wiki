@@ -1,7 +1,3 @@
-## ピトー管の内径選定
-<img src="https://github.com/user-attachments/assets/a04073a2-bf50-4d67-8184-97ad48126de8" style="max-width:400px;max-height:200px;">
-
-## CFパイプ
 発注先：https://cfrp-japan.com/pipe/
 |諸元||
 |:--:|:--|
