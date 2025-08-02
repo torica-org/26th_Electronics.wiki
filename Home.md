@@ -1,8 +1,6 @@
-<s>Welcome to the TORICA_Electric wiki!</s>
+*Welcome to the TORICA_Electric wiki!*
 
-東京理科大学鳥人間サークル鳥科 電装班のWikiです．
 
-# 目次
-- [ホーム]()
 - [26th]()
-  - []
+  - [製作計画]()
+  - [スケジュール]()
