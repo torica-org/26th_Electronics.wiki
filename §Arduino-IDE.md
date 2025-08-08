@@ -6,6 +6,9 @@ https://github.com/earlephilhower/arduino-pico/releases/download/global/package_
 
 
 # 破損したPicoのUF2ファイルを復旧する
+作成したソフトウェアに問題がないのにマイコンが正しく動作しない場合は、
+内部のUF2ファイルが破損しているかもしれません。
+以下の手順で解決できる場合があります。
 ## 手順
 1. 「rp2-pico-xxxxxxxxx.uf2」をドラッグ＆ドロップ
 2. 自動的にPicoが再起動
