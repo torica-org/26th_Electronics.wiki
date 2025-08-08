@@ -4,6 +4,19 @@
 https://github.com/earlephilhower/arduino-pico/releases/download/global/package_rp2040_index.json
 ```
 
+
+# 破損したPicoのUF2ファイルを復旧する
+## 手順
+1. 「rp2-pico-xxxxxxxxx.uf2」をドラッグ＆ドロップ
+2. 自動的にPicoが再起動
+3. 復旧完了
+## 「rp2-pico-xxxxxxxxx.uf2」のダウンロード
+- [Pico](https://micropython.org/download/rp2-pico/rp2-pico-latest.uf2)
+- [Pico W](https://micropython.org/download/rp2-pico-w/rp2-pico-w-latest.uf2)
+- [Pico 2](https://micropython.org/download/RPI_PICO2/RPI_PICO2-latest.uf2)
+- [Pico 2 W](https://downloads.raspberrypi.com/micropython/mp_firmware_unofficial_latest.uf2)
+
+
 # 実践課題
 ## UART(1)
 ![](https://github.com/TORICA-Org/TORICA_Electric/blob/main/25th/edu3.jpg)
