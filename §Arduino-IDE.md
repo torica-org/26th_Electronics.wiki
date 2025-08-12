@@ -13,14 +13,16 @@ https://github.com/earlephilhower/arduino-pico/releases/download/global/package_
 - "UF2_Board"を選択して、書き込みを試みてください。
 
 ## UF2ファイルを復旧する
-作成したソフトウェアに問題がないのにマイコンが正しく動作しない場合は、
+- 作成したソフトウェアに問題がないのにマイコンが正しく動作しない場合は、
 内部のUF2ファイルが破損しているかもしれません。
-以下の手順で解決できる場合があります。
-## 手順
+- 以下の手順で解決できる場合があります。
+
+**手順**
 1. 「rp2-pico-xxxxxxxxx.uf2」をドラッグ＆ドロップ
 2. 自動的にPicoが再起動
 3. 復旧完了
-## 「rp2-pico-xxxxxxxxx.uf2」のダウンロード
+
+**「rp2-pico-xxxxxxxxx.uf2」のダウンロード**
 - [Pico](https://micropython.org/download/rp2-pico/rp2-pico-latest.uf2)
 - [Pico W](https://micropython.org/download/rp2-pico-w/rp2-pico-w-latest.uf2)
 - [Pico 2](https://micropython.org/download/RPI_PICO2/RPI_PICO2-latest.uf2)
