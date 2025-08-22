@@ -3,15 +3,15 @@
 特に、「全体連絡」などがフォローされていないと、**一切の通知が来ません**。
 
 |1|サーバーガイドへ進みます。|
-|--|--|
+|--|:--|
 ||<img src="https://github.com/TORICA-Org/TORICA_Electric/blob/main/26th/discord/serverGuide.jpg" width="500px">|
 
 |2|「カスタマイズ」の回答を必ずしてください。すでに回答している人も、チェックを一度外してからもう一度回答してください。その後、「すべてのチャンネル」に移動します。|
-|--|--|
+|--|:--|
 ||<img src="https://github.com/TORICA-Org/TORICA_Electric/blob/main/26th/discord/sitsumon.jpg" width="500px">|
 
 |3|「26代全体」および「26代製作」の「カテゴリーをフォロー」にチェックが入っていることを確認してください。|
-|--|--|
+|--|:--|
 ||<img src="https://github.com/TORICA-Org/TORICA_Electric/blob/main/26th/discord/zentai.jpg" width="500px">|
 ||<img src="https://github.com/TORICA-Org/TORICA_Electric/blob/main/26th/discord/seisaku.jpg" width="500px">|
 
