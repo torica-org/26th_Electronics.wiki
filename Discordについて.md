@@ -2,7 +2,7 @@
 こちらの設定は必ず行なってください。
 特に、「全体連絡」などがフォローされていないと、**一切の通知が来ません**。
 
-|1|サーバーガイドへ進みます。|
+|1|「チャンネル&ロール」へ進みます。|
 |--|:--|
 ||<img src="https://github.com/TORICA-Org/TORICA_Electric/blob/main/26th/discord/serverGuide.jpg" width="500px">|
 
