@@ -6,7 +6,7 @@
 |--|:--|
 ||<img src="https://github.com/TORICA-Org/TORICA_Electric/blob/main/26th/discord/serverGuide.jpg" width="500px">|
 
-|2|「カスタマイズ」の回答を必ずしてください。すでに回答している人も、チェックを一度外してからもう一度回答してください。カスタマイズの設定が表示されない場合は、タスクキルをすることで解消される場合があります。その後、「すべてのチャンネル」に移動します。|
+|2|「カスタマイズの質問」が2つあります．どちらにも必ず回答してください。すでに回答している人も、チェックを一度外してからもう一度回答してください。カスタマイズの設定が表示されない場合は、タスクキルをすることで解消される場合があります。その後、「すべてのチャンネル」に移動します。|
 |--|:--|
 ||<img src="https://github.com/TORICA-Org/TORICA_Electric/blob/main/26th/discord/sitsumon.jpg" width="500px">|
 
